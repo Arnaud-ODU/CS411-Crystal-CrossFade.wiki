@@ -6,7 +6,7 @@
 
 **Keyboard** - An electronic piano used to produce sound and MIDI information.
 
-**Monophony - A phrase of music in which only a single voice is played at a time.
+**Monophony** - A phrase of music in which only a single voice is played at a time.
 
 **Musical Instrument Digital Interface (MIDI)** - A communications protocol used to connect physical and virtual music devices and instruments. MIDI files store note information which can be used to trigger instruments and devices.
 
