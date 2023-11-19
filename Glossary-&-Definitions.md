@@ -1,4 +1,4 @@
-**Authors:** Selai Naim 
+Author: Selai Naim 
 
 **Convolutional Neural Network (CNN)** - Deep learning algorithm which can differentiate one image from another by assigning weights and biases to different aspects of the images. It is used in audio to differentiate different frequencies in a visual format.
 
