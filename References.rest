@@ -1,7 +1,7 @@
 Automatic Music Transcription and Ethnomusicology: A user study. (n.d.). Retrieved from
       https://diva-portal.org/smash/get/diva2:1474663/FULLTEXT01.pdf
 
-H. Takeda, T. Nishimoto and S. Sagayama, "Rhythm and Tempo Analysis Toward Automatic
+H.Takeda, T. Nishimoto and S. Sagayama, "Rhythm and Tempo Analysis Toward Automatic
       Music Transcription," 2007 IEEE International Conference on Acoustics, Speech and 
       Signal Processing - ICASSP '07, Honolulu, HI, USA, 2007, pp. IV-1317-IV-1320, doi:
       10.1109/ICASSP.2007.367320. 
