@@ -5,3 +5,4 @@ The architecture of the CrossFade prototype begins with live audio inputs from a
 ![image](https://github.com/Arnaud-ODU/CS411-Crystal-CrossFade/assets/91424587/171d88ee-18ff-4d4b-8af7-eaf7ae5f9803)
 
 # User-Interface
+<images placeholder(Mohamed)>
