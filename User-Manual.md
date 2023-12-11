@@ -22,6 +22,6 @@ To edit the duration of a note, select the note you wish to edit and then select
 ### Editing song key
 To edit the key of the song, there are two drop-down menus. The left menu allows you to select the key letter you wish to be in, and the right one allows you to select the mode (currently, only major and minor are available).
 ### Transpose the song
-To transpose the song, the process is very similar to editing the key of the song. There are again two drop-down menus, the left allowing you to pick which key you want, and the right allowing you to select the mode. There are two additional buttons that allow you to you transpose the song up and down by a half-step (semitone).
+To transpose the song, the process is very similar to editing the key of the song. There are again two drop-down menus, the left allowing you to pick which key you want, and the right allowing you to select the mode. There are two additional buttons that allow you to you transpose the song up or down by a half-step (semitone).
 ### Automatic error correction
 ### Exporting a file
