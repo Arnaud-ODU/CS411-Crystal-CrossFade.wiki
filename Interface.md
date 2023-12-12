@@ -8,6 +8,12 @@ This is the first page the user will be greeted with. The user will have the opt
 
 ![image](https://github.com/Arnaud-ODU/CS411-Crystal-CrossFade/assets/88407117/5dc08bc4-39e0-4967-9937-05ee1eb43fcb)
 ## Editor Page
+This will be what the user will see once they click the editor button on the main menu. The user will be able to:
+1. Import/Export Files
+2. Manual Editing of Note Features
+3. Beam Correction
+4. Music Sheet Viewer
+
 ![image1](https://github.com/Arnaud-ODU/CS411-Crystal-CrossFade/assets/88407117/a3043a14-a63a-4e76-a230-239a1be17c29)
 
 # BackEnd Auto-Correction
