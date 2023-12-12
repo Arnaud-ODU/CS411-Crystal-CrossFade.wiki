@@ -1,6 +1,7 @@
 **Authors:** Hyacinth Abad, Mohamed Abdullahi
 # User-Interface
 ## Main Menu
+This is the first page the user will be greeted with. From here the user can go straight to the editor to work on their music piece, profile to load their preferred settings and settings to set up the parameters best for them.  
 ![image](https://github.com/Arnaud-ODU/CS411-Crystal-CrossFade/assets/88407117/5dc08bc4-39e0-4967-9937-05ee1eb43fcb)
 ## Editor Page
 ![image1](https://github.com/Arnaud-ODU/CS411-Crystal-CrossFade/assets/88407117/a3043a14-a63a-4e76-a230-239a1be17c29)
