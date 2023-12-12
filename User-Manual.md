@@ -1,6 +1,7 @@
-**Authors: Dylan Hopper, Virginia Vano Ruano, Mohamed Abdullahi**
+**Authors: Dylan Hopper, Virginia Vano Ruano, Mohamed Abdullahi, Hyacinth Abad**
 # What is CrossFade? 
-CrossFade is a music transcription software that allows you to manually edit XML and MusicXML files, and use our advanced trainer AI model to detect and correct common transcription errors.
+CrossFade is a music transcription software that allows you to manually edit XML and MusicXML files, and use our advanced trainer AI model to detect and correct common transcription errors. CrossFade is designed to be accessible to the general public and user-friendly for musicians at all
+skill levels.
 # How to run CrossFade
 Once you open the application, you will see CrossFade's menu screen. Here, you can change the settings on the left, or select a profile on the right. In the middle, you will find a button that leads you to the editor screen, where you can import files and make edits. In this screen, the different editor features are located on the left of the screen, while the score being edited will be located at the space on the right of the screen.
 # How to use CrossFade
