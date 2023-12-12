@@ -1,10 +1,12 @@
 **Authors:** Joseph Wassell
 Main Menu Page:
 ![image](https://github.com/Arnaud-ODU/CS411-Crystal-CrossFade/assets/106350675/71c00793-6b03-4460-8cf1-56e8f149542a)
+
 This page will allow the user to access different functionalities of the program, including settings, profiles, and the editor. Currently only the editor is implemented.
 
 Editor Page:
 ![image](https://github.com/Arnaud-ODU/CS411-Crystal-CrossFade/assets/106350675/5cdf3277-591a-4796-9f03-edeae9f5519d)
+
 The editor page allows the user to adjust sheet music and use the AI algorithms to correct errors. 
 
 In the top left of the page, there is a menu. By choosing File > Import, various sheet music files can be imported to be edited. This menu can also export files after desired edits have been made. 
