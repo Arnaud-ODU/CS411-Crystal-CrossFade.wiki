@@ -1,4 +1,5 @@
 **Authors:** Joseph Wassell
+
 Main Menu Page:
 ![image](https://github.com/Arnaud-ODU/CS411-Crystal-CrossFade/assets/106350675/71c00793-6b03-4460-8cf1-56e8f149542a)
 
