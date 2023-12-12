@@ -1,4 +1,4 @@
-**Authors: Dylan Hopper, Virginia Vano Ruano**
+**Authors: Dylan Hopper, Virginia Vano Ruano, Mohamed Abdullahi**
 # What is CrossFade? 
 CrossFade is a music transcription software that allows you to manually edit XML and MusicXML files, and use our advanced trainer AI model to detect and correct common transcription errors.
 # How to run CrossFade
@@ -26,6 +26,9 @@ To edit the key of the song, there are two drop-down menus. The left menu allows
 To transpose the song, the process is very similar to editing the key of the song. There are again two drop-down menus, the left allowing you to pick which key you want, and the right allowing you to select the mode. There are two additional buttons that allow you to you transpose the song up or down by a half-step (semitone).
 ### Automatic error correction
 If you want the file to be corrected, you can select the kind of error that you want to correct on the left menu in the editor screen. For example, you can click the 'Correct beams' button in the 'Beam corrections' section, and it will look for and mark those errors for you. Afterwards, you can decide if you want to make the changes or not.
+
+<img width="419" alt="img4" src="https://github.com/Arnaud-ODU/CS411-Crystal-CrossFade/assets/88407117/d7627fc3-a388-43c1-b77b-ce6ae77a57ce">
+
 ### Exporting a file
 In the editor menu, you will see different tabs on the menu bar on the top of the window. Select the 'file' tab, click on 'Export file', and then select the desired file you want to export your work into.
 ![img2](https://github.com/Arnaud-ODU/CS411-Crystal-CrossFade/assets/88407117/6ce8f0c2-119c-4873-86ea-6645c510e4fe)
