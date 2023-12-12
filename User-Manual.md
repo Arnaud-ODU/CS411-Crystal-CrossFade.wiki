@@ -6,6 +6,7 @@ Once you open the application, you will see CrossFade's menu screen. Here, you c
 # How to use CrossFade
 ### Importing a file
 Once in the editor menu, you will see different tabs on the menu bar on the top of the window. Select the 'file' tab, click on 'Import file', and then select the desired file you want to import.
+![img3](https://github.com/Arnaud-ODU/CS411-Crystal-CrossFade/assets/88407117/944437de-6b03-4468-b556-64d5e2e3381a)
 ### Editing the time signature
 To edit the time signature of a song, you simply select the time signature you want from the drop-down menu near the top of the application under the text "Time Signatures".
 ### Editing note dynamics
@@ -27,3 +28,4 @@ To transpose the song, the process is very similar to editing the key of the son
 If you want the file to be corrected, you can select the kind of error that you want to correct on the left menu in the editor screen. For example, you can click the 'Correct beams' button in the 'Beam corrections' section, and it will look for and mark those errors for you. Afterwards, you can decide if you want to make the changes or not.
 ### Exporting a file
 In the editor menu, you will see different tabs on the menu bar on the top of the window. Select the 'file' tab, click on 'Export file', and then select the desired file you want to export your work into.
+![img2](https://github.com/Arnaud-ODU/CS411-Crystal-CrossFade/assets/88407117/6ce8f0c2-119c-4873-86ea-6645c510e4fe)
